@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="VULGARIS ESPORT - Équipe eSport compétitive internationale." />
+  <title>VULGARIS ESPORT</title>
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container header__inner">
+      <h1 class="logo">VULGARIS ESPORT</h1>
+      <nav class="nav">
+        <a href="#team" data-i18n="nav.team">Présent sur</a>
+        <a href="#tournaments" data-i18n="nav.tournaments">Tournois</a>
+        <a href="#highlights" data-i18n="nav.highlights">Highlights</a>
+        <a href="#partners" data-i18n="nav.partners">Partenaires</a>
+        <a href="#shop" data-i18n="nav.shop">Boutique</a>
+        <a href="#about" data-i18n="nav.about">À propos</a>
+      </nav>
+      <div class="header__actions">
+        <!-- Sélecteur langue -->
+        <select id="langSwitcher" class="lang-switcher">
+          <option value="fr">FR</option>
+          <option value="en">EN</option>
+        </select>
+
+        <!-- Bouton Login -->
+        <button id="loginBtn" class="btn btn-outline">Login</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container">
+      <h2 class="hero__title" data-i18n="hero.title">Dominer l’arène. Inspirer la communauté.</h2>
+      <p class="hero__subtitle" data-i18n="hero.subtitle">Équipe eSport Française  – Compétition, passion, victoire.</p>
+      <div class="hero__actions">
+        <a href="https://discord.gg/tQkGQSzjqG" class="btn btn-primary" target="_blank" data-i18n="hero.discord">
+          <i class="fa-brands fa-discord"></i>  Discord
+        </a>
+        <a href="https://www.twitch.tv/vulgaris_esport" class="btn btn-outline" target="_blank" data-i18n="hero.twitch">
+          <i class="fa-brands fa-twitch"></i> Twitch
+        </a>
+        <a href="https://x.com/Vulgaris_esport" class="btn btn-outline" target="_blank" data-i18n="hero.x">
+          <i class="fa-brands fa-x-twitter"></i>  X
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section id="team" class="section">
+    <div class="container">
+      <h2 class="section__title" data-i18n="team.title">Présent sur</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Rocket League</h3>
+          <p data-i18n="team.rl">Compétitions et tournois </p>
+        </div>
+        <div class="card">
+          <h3>FIFA</h3>
+          <p data-i18n="team.fifa">Compétitions En ligne / Irl  </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOURNAMENTS -->
+  <section id="tournaments" class="section section--alt">
+    <div class="container">
+      <h2 class="section__title" data-i18n="tournaments.title">Tournois</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>World eSport Cup 2024</h3>
+          <p data-i18n="tournaments.result1">Top 3 mondial - Rocket League</p>
+        </div>
+        <div class="card">
+          <h3>European Masters 2025</h3>
+          <p data-i18n="tournaments.result2">Champion - FIFA</p>
+        </div>
+        <div class="card">
+          <h3>Bulgarian Gaming Fest</h3>
+          <p data-i18n="tournaments.result3">Finaliste - Rocket League</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HIGHLIGHTS -->
+  <section id="highlights" class="section">
+    <div class="container">
+      <h2 class="section__title" data-i18n="highlights.title">Highlights</h2>
+      <div class="grid">
+        <div class="card"><p data-i18n="highlights.clip1">🔥 But incroyable en Rocket League</p></div>
+        <div class="card"><p data-i18n="highlights.clip2">⚽ Match épique FIFA</p></div>
+        <div class="card"><p data-i18n="highlights.clip3">🎥 Compilation best-of Twitch</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARTNERS -->
+  <section id="partners" class="section section--alt">
+    <div class="container">
+      <h2 class="section__title" data-i18n="partners.title">Nos partenaires</h2>
+      <p data-i18n="partners.text">Ils nous soutiennent :</p>
+      <div class="grid">
+        <div class="card">🎮 Sponsor 1</div>
+        <div class="card">💻 Sponsor 2</div>
+        <div class="card">🏆 Sponsor 3</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SHOP -->
+  <section id="shop" class="section">
+    <div class="container">
+      <h2 class="section__title" data-i18n="shop.title">Boutique</h2>
+      <p class="section__text" data-i18n="shop.text">Découvre nos produits exclusifs Vulgaris Esport.</p>
+      <a href="https://lemaillotesport.com/produit/maillot-esport-vulgaris-2024/" target="_blank" class="btn btn-primary" data-i18n="shop.visit">Accéder à la boutique</a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section__title" data-i18n="about.title">À propos</h2>
+      <p class="section__text" data-i18n="about.text">VULGARIS ESPORT est une équipe eSport  Française spécialisée sur Rocket League et FIFA. Notre objectif : devenir une référence tout en inspirant la communauté gaming.</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p data-i18n="footer.text">© 2025 VULGARIS ESPORT. Tous droits réservés.</p>
+      <div class="social-links">
+        <a href="https://discord.gg/tQkGQSzjqG" target="_blank"><i class="fa-brands fa-discord"></i></a>
+        <a href="https://twitch.tv/toncompte" target="_blank"><i class="fa-brands fa-twitch"></i></a>
+        <a href="https://x.com/Vulgaris_esport" target="_blank"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="https://youtube.com/@toncompte" target="_blank"><i class="fa-brands fa-youtube"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SCRIPT TRADUCTION -->
+  <script>
+    const translations = {
+      fr: {
+        "nav.team": "Jeux",
+        "nav.tournaments": "Tournois",
+        "nav.highlights": "Highlights",
+        "nav.partners": "Partenaires",
+        "nav.shop": "Boutique",
+        "nav.about": "À propos",
+        "hero.title": "Dominer l’arène. Inspirer la communauté.",
+        "hero.subtitle": "Équipe eSport Française – Compétition, passion, victoire.",
+        "hero.discord": " Discord",
+        "hero.twitch": "Twitch",
+        "hero.x": " X",
+        "team.title": "Jeux",
+        "team.rl": "Compétitions et tournois ",
+        "team.fifa": "Compétitions Online/Irl",
+        "tournaments.title": "Tournois",
+        "tournaments.result1": "Top 3 mondial - Rocket League",
+        "tournaments.result2": "Champion - FIFA",
+        "tournaments.result3": "Finaliste - Rocket League",
+        "highlights.title": "Highlights",
+        "highlights.clip1": "🔥 But incroyable en Rocket League",
+        "highlights.clip2": "⚽ Match épique FIFA",
+        "highlights.clip3": "🎥 Compilation best-of Twitch",
+        "partners.title": "Nos partenaires",
+        "partners.text": "Ils nous soutiennent :",
+        "shop.title": "Boutique",
+        "shop.text": "Découvre nos produits exclusifs Vulgaris Esport.",
+        "shop.visit": "Accéder à la boutique",
+        "about.title": "À propos",
+        "about.text": "VULGARIS ESPORT est une équipe eSport Française spécialisée sur Rocket League et FIFA.",
+        "footer.text": "© 2025 VULGARIS ESPORT. Tous droits réservés."
+      },
+      en: {
+        "nav.team": "Games",
+        "nav.tournaments": "Tournaments",
+        "nav.highlights": "Highlights",
+        "nav.partners": "Partners",
+        "nav.shop": "Shop",
+        "nav.about": "About",
+        "hero.title": "Dominate the arena. Inspire the community.",
+        "hero.subtitle": "French eSports team – Competition, passion, victory.",
+        "hero.discord": " Discord",
+        "hero.twitch": "Twitch",
+        "hero.x": " X",
+        "team.title": "Games ",
+        "team.rl": " Rocket League competitions",
+        "team.fifa": " Tournaments Online / Irl",
+        "tournaments.title": "Tournaments",
+        "tournaments.result1": "Top 3 Worldwide - Rocket League",
+        "tournaments.result2": "Champion - FIFA",
+        "tournaments.result3": "Finalist - Rocket League",
+        "highlights.title": "Highlights",
+        "highlights.clip1": "🔥 Insane Rocket League Goal",
+        "highlights.clip2": "⚽ Epic FIFA Match",
+        "highlights.clip3": "🎥 Twitch Best-of Compilation",
+        "partners.title": "Our Partners",
+        "partners.text": "They support us:",
+        "shop.title": "Shop",
+        "shop.text": "Discover our exclusive Vulgaris Esport products.",
+        "shop.visit": "Visit the shop",
+        "about.title": "About",
+        "about.text": "VULGARIS ESPORT is an international eSports team specializing in Rocket League and FIFA. Our goal: become a worldwide reference while inspiring the gaming community.",
+        "footer.text": "© 2025 VULGARIS ESPORT. All rights reserved."
+      }
+    };
+
+    function switchLanguage(lang) {
+      document.querySelectorAll("[data-i18n]").forEach(el => {
+        const key = el.getAttribute("data-i18n");
+        if (translations[lang] && translations[lang][key]) {
+          el.textContent = translations[lang][key];
+        }
+      });
+    }
+
+    document.getElementById("langSwitcher").addEventListener("change", e => {
+      switchLanguage(e.target.value);
+    });
+
+    switchLanguage("fr"); // langue par défaut
+  </script>
+
+  <!-- NETLIFY IDENTITY -->
+  <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+  <script>
+    const loginBtn = document.getElementById("loginBtn");
+    loginBtn.addEventListener("click", () => {
+      netlifyIdentity.open();
+    });
+
+    netlifyIdentity.on("init", user => {
+      if (user) loginBtn.textContent = "Logout";
+    });
+
+    netlifyIdentity.on("login", user => {
+      loginBtn.textContent = "Logout";
+      location.reload();
+    });
+
+    netlifyIdentity.on("logout", () => {
+      loginBtn.textContent = "Login";
+      location.reload();
+    });
+  </script>
+</body>
+</html>
